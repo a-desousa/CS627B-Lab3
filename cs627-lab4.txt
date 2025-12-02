@@ -1,0 +1,30 @@
+//Authors:Dolapo Ekundayo 25259003, Assia de Sousa 20361001
+Option 3: Online Course Enrollment System
+
+Course
+Base abstract class with fields, a constructor, getters, and methods. We included an abstract method calculatefinalPrice(), a final constant PLATFORM_NAME, static counter totalCoursesCreated, and a method that can't be overridden.
+
+Subclasses programingcourse, designCourse, marketingCourse
+Subclasses implemented the abstract method. We used super in constructors, and overrode the method from the base class. Our subclasses were extended from the parent class and implemented the Discountable interface.
+
+Discountable
+Interface  with an abstract and default method to apply discounts and print a discount policy.
+
+Enrollment
+Enrollment management class with fields, a certification eligibility method, a getter, a method to print enrollments, and a static method to get total enrollments which tracks total objects created.
+
+CourseType
+Enum to represent types PROGRAMMING, DESIGN, and MARKETING. We use this is course utils to filter by type.
+
+course utils
+Iterates through the list<Course> and implemented static utility methods to print a course summary, filter by type method which uses enum, and calculate total revenue. We also used casting and instanceof to create a collection of mixed objects, calls subclass behavior after downcast. In this case, it applies the type-specific logic of individual discount amounts.
+
+GlobalRules
+In this interface, we added a static method to check if a student is eligible for Certification based on their completion rate of the course.
+
+main
+We created 3 courses and put them in an array list. We created 3 student objects that enrolled into courses, and used methods to print enrollment details, check certification eligibility, print course summary and discounted price through utils. We also filtered for the programming type and calculated the total estimated revenue generated from courses. We finally printed the total courses created and total student enrollment.
+
+
+
+
